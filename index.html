@@ -1,0 +1,107 @@
+<!-- for dubbed videos and subtitle generation  -->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Video Summarizer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="sidebar">
+    <h2>
+      <div id="user-info" style="margin:5px 20px; font-size: 20px; font-weight: 600; color: #f4eff8;"></div>
+    </h2>
+    <div id="subscribeButtonContainer">
+      <button onclick="handleSubscription()" class="subscribe">👑 Premium</button>
+    </div>
+    <button id="contact-us">📞 Contact-Us</button>
+    <button id="Sign-out"> 🔓 Sign Out</button>
+    <footer class="sidebar-footer">
+      <p class="usage-info">
+      <div id="subscriptionStatus" class="usage-counter">
+        <div id="statusMessage"></div>
+        <div>File Uploads: <span id="uploadCountDisplay">0</span>/<span id="maxUploads">3</span></div>
+      </div>
+      </p>
+      🔔 Powered by <strong>Bell Blaze Technologies</strong>
+    </footer>
+  </div>
+  <div class="main-container">
+    <div class="logo">
+      <img src="logo.svg" alt="App Logo" />
+    </div>
+    <h1>Video Summarizer</h1>
+    <p class="subtitle">Upload a video or paste a URL to get an instant summary</p>
+    <div class="content">
+      <div class="upload-section">
+        <h3>Upload Video File</h3>
+        <br>
+        <div id="upload-box" class="upload-box">
+          <div class="upload-icon">&#8682;</div>
+          <p><strong>Drag & drop your video here</strong></p>
+          <p>Or click to browse (MP4, AVI, MOV up to 100MB)</p>
+          <input type="file" id="file-input" accept="video/*" hidden>
+        </div>
+        <div class="or-divider">OR</div>
+        <div class="url-input">
+          <label for="video-url">Paste Video URL</label>
+          <input type="text" id="video-url" placeholder="Paste a video URL (YouTube, Vimeo, etc.)" />
+        </div>
+      </div>
+      <div class="summary-section">
+        <h3>Summary</h3>
+        <br>
+        <div id="summary-box" class="summary-box">
+          Your summary will appear here
+        </div>
+        <h4 style="margin-top: 60px;">Highlights</h4>
+        <select id="highlight-dropdown" onchange="playSelectedClip()" class="highlight-dropdown">
+          <option value="">Select Highlight </option>
+        </select>
+        <div>
+           <div id="highlight-container" style="display: none; position: relative;">
+            <button id="close-highlight" title="Close Highlight Clip">×</button>
+            <video id="highlight-player" class="highlight-player" width="640" height="360" controls></video>
+          </div>
+          <h4 style="margin-top: 60px;">Dubbed Version</h4>
+          <select id="dubbed-dropdown" onchange="playSelectedDubbed()" class="dubbed-dropdown">
+            <option value="">select dubbed version </option>
+            <div>
+          </select>
+          <div id="dubbed-container" style="display: none; position: relative; margin-top:10px;">
+            <button id="close-dubbed" title="Close Dubbed Video">×</button>
+            <video id="dubbed-player" width="640" height="360" controls></video>
+          </div>
+          <div> 
+            <div id="highlight-container" style="display: none; position: relative;">
+              <button id="close-highlight" title="Close Highlight Clip">×</button>
+              <video id="highlight-player" class="highlight-player" width="640" height="360" controls></video>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+    <div class="buttons">
+      <button id="summarize-btn">Summarize Video</button>
+      <button id="clear-btn">Clear</button>
+      <button id="download-btn">Watch Short Clip</button>
+      <audio id="summaryAudio" controls style="display:none;">
+        <source type="audio/mpeg">
+        Your browser does not support the audio element.
+      </audio>
+    </div>
+  </div>
+  <script src="./js/script.js"></script>
+</body> 
+
+</html> 
+
+
+

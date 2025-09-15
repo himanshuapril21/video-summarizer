@@ -1,0 +1,411 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #f9f8ff;
+  padding: 40px;
+  color: #333;
+  
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2.5rem;
+  color: #4D55CC;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 40px;
+}
+
+.content {
+  display: flex;
+  gap: 30px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.upload-section, .summary-section {
+  flex: 1 1 45%;
+}
+
+.upload-box {
+  border: 2px dashed #ccc;
+  border-radius: 10px;
+  padding: 30px;
+  cursor: pointer;
+  background: white;
+  transition: 0.3s;
+  min-height: 200px;  
+}
+
+.upload-box:hover {
+  border-color: #a78bfa;
+  box-shadow: 0 0 5px #a78bfa60;
+}
+
+.upload-icon {
+  font-size: 32px;
+  color: #4D55CC;
+  margin-bottom: 10px;
+}
+
+.or-divider {
+  margin: 20px 0;
+  font-weight: bold;
+  color: #999;
+}
+
+.url-input {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.url-input input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.summary-box {
+  height: 200px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: left;
+  color: #999;
+  overflow-y: auto;
+}
+
+.buttons {
+  margin-top: 30px;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+#summarize-btn {
+  background: #a78bfa; 
+  color: white; 
+}
+
+#summarize-btn:hover {
+   background: #6e68bc; 
+  
+  
+}
+
+#clear-btn {
+  color: #7A73D1;
+  border: 1px solid #7A73D1;
+  background: none;
+}
+
+#clear-btn:hover {
+  background: #6e68bc; 
+}
+
+#download-btn:hover {
+  /* background: #3e44a3; */
+  background:#6e68bc;
+  color: white;
+}
+
+#download-btn {
+  color: #7A73D1;
+  border: 1px solid #7A73D1;
+  background: none;
+  
+}
+
+ #premium-purchase{
+  background: #FDFDFD;
+  color: rgb(10, 10, 10);
+  font-size: medium;
+}
+
+#premium-purchase:hover {
+  background:#F2F2F2;
+}
+
+
+
+#Sign-out{
+  background: #7A73D1;
+  color: white; 
+}
+
+
+#Sign-out:hover {
+  background:#6e68bc;
+} 
+
+#contact-us{
+  background: #7A73D1;
+  color: white; 
+} 
+
+#contact-us:hover {
+  background:#6e68bc;
+}  */
+
+
+body {
+  margin: 0;
+  display: flex;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+
+
+/* Sidebar styles */
+.sidebar {
+  width: 240px;
+  background-color: #4D55CC;
+  color: white;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  position: fixed;
+  left: 0;
+  top: 0;
+  bottom: 0;
+}
+
+.sidebar h2 {
+  margin-bottom: 30px;
+  font-size: 20px;
+}
+
+.sidebar button {
+  background-color: white;
+  color: #7c3aed;
+  font-weight: bold;
+  border: none;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.sidebar button:hover {
+  background-color: #f3f4f6;
+}
+
+.sidebar-footer {
+  margin-top: auto;
+  font-size: 14px;
+  color: #ddd;
+  text-align: center;
+}
+
+/* Main content area */
+.main-container {
+  margin-left: 240px;
+  padding: 40px;
+  flex-grow: 1;
+  background: #f9f8ff;
+  overflow-y: auto;
+  width: calc(100% - 240px);
+  
+}
+
+
+.logo img {
+  width: 200px;
+  height: auto;
+  margin-top: 0;
+  margin-bottom: 20px;
+  float: right;
+}
+
+
+.logo {
+  height: 50px;  /* Adjust as needed */
+   width: auto;
+}
+
+
+/* Subscription Styles */
+.usage-counter {
+    text-align: center;
+    font-size: 11px;
+    margin-bottom: 15px;
+    color: black
+}
+ 
+.usage-counter strong {
+    color: #dc3545;
+}
+ 
+.usage-counter span {
+    font-weight: bold;
+    color: black;
+}
+ 
+.premium-badge strong {
+    font-weight: 600;
+    color: black;
+}
+ 
+.premium-badge {
+    color: white;
+    border-radius: 4px;
+    font-size: 11px;
+}
+ 
+.subscribe {
+    margin-bottom: 5px;
+    width: 100%;
+    justify-content: center;
+    padding: 10px;
+    background: #2e80bb;
+}
+ 
+.subscribe:hover {
+    background: #0056b3;
+}
+ 
+
+
+
+
+/* Subscription Page Styles */
+.company-logo {
+    padding: 10px;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    width: 200px; /* Adjust size */
+    height: auto;
+    opacity: 0.8; /* Adjust transparency */
+}
+ 
+.subscription-container {
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+ 
+.subscription-container h1 {
+    text-shadow: none;
+    color: #333;
+    margin-bottom: 0.5rem;
+}
+ 
+.subscription-container p {
+    color: #666;
+    margin-bottom: 2rem;
+}
+ 
+.form-group {
+    margin-bottom: 1.5rem;
+}
+ 
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: #444;
+}
+ 
+.form-group input {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+ 
+.proceed-button {
+    width: 100%;
+    padding: 1rem;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+ 
+.proceed-button:hover {
+    background-color: #45a049;
+}
+ 
+
+
+.highlight-title {
+  margin-top: 50px;
+  font-size: 20px;
+  color: #333;
+}
+
+/* Dropdown styling */
+.highlight-dropdown {
+  width: 100%;
+  max-width: 640px;
+  padding: 7.5px;
+  font-size: 16px;
+  margin-top: 7.5px;
+  margin-bottom: 20px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* Video player */
+.highlight-player {
+  display: none;
+  display: block;
+  margin-top: 10px;
+  max-width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+ /* new from here  */
+
+.dubbed-dropdown {
+  width: 100%;
+  max-width: 640px;
+  padding: 7.5px;
+  font-size: 16px;
+  margin-top: 7.5px;
+  margin-bottom: 20px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+
+
+
+
